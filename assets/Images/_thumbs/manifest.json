@@ -332,14 +332,6 @@
    "1600": "/assets/Images/_thumbs/Starfield/Starfield 2026-01-10 12-16-17_257-1600.webp"
   }
  },
- "/assets/Images/community/1557825671789674497.webp": {
-  "w": 1280,
-  "h": 720,
-  "t": {
-   "480": "/assets/Images/_thumbs/community/1557825671789674497-480.webp",
-   "960": "/assets/Images/_thumbs/community/1557825671789674497-960.webp"
-  }
- },
  "/assets/Images/community/1558160755667238993.webp": {
   "w": 1280,
   "h": 720,
@@ -522,6 +514,14 @@
   "t": {
    "480": "/assets/Images/_thumbs/community/1574381322418262058-6-480.webp",
    "960": "/assets/Images/_thumbs/community/1574381322418262058-6-960.webp"
+  }
+ },
+ "/assets/Images/community/1577389320745132244.webp": {
+  "w": 1280,
+  "h": 720,
+  "t": {
+   "480": "/assets/Images/_thumbs/community/1577389320745132244-480.webp",
+   "960": "/assets/Images/_thumbs/community/1577389320745132244-960.webp"
   }
  },
  "/assets/Images/forge-hex-dark.webp": {
