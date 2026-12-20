@@ -28,33 +28,25 @@ Exécuter la liste depuis des disques durs (HDD) ou des lecteurs externes est **
 
 </div>
 
-<div class="modlist-size" data-modlist-size data-modlist-source="https://raw.githubusercontent.com/Alaxouche/extrasolar-containment-protocol/main/modlist.json" data-modlist-title="Extrasolar Containment Protocol">
-  <strong>Space required:</strong>
-  <span data-modlist-total>Loading...</span> total,
-  including <span data-modlist-install>Loading...</span> for install
-  and <span data-modlist-download>Loading...</span> for downloads.
-  <span data-modlist-version hidden>Version</span>
+<div class="modlist-size">
+<p lang="en"><strong>Space required:</strong> <span data-modlist-total>Loading...</span> in total, including <span data-modlist-install>Loading...</span> for the install and <span data-modlist-download>Loading...</span> for the downloads.</p>
+<p lang="fr"><strong>Espace nécessaire :</strong> <span data-modlist-total>Loading...</span> au total, dont <span data-modlist-install>Loading...</span> pour l'installation et <span data-modlist-download>Loading...</span> pour les téléchargements.</p>
 </div>
-
-<noscript>
-  <p><strong>Space required:</strong> Refer to the Wabbajack gallery for current size information.</p>
-</noscript>
 
 <div lang="en" markdown="1">
 
-> If the space requirement is uncomfortable, you can delete downloads once installed. You can also set your download location to a different drive.
+> If the space requirement is uncomfortable, you can delete downloads once installed. You can also set your download location to a different drive. The Wabbajack troubleshooting FAQ recommends keeping an extra 40 to 60 GB free on top of these numbers during installation.
 {: .note }
 
 | Configuration         | CPU        | GPU                | RAM          | Storage                | Display          | FPS |
 |-----------------------|------------|--------------------|--------------|------------------------|------------------|-----|
-| **Minimum Specs**     | i5-9600k   | Nvidia RTX 2070    | 16 GB DDR4   | 500 GB SATA III SSD    | FHD 60 Hz        | 45  |
+| **Minimum Specs**     | i5-9600k   | Nvidia RTX 2070    | 16 GB DDR4   | SATA SSD, space above  | FHD 60 Hz        | 45  |
 | **Recommended Specs** | i7-10700k  | Nvidia RTX 3080    | 32 GB DDR4   | 1 TB M.2 SSD           | FHD 60 Hz        | 60  |
 | **Author's Specs**    | i5-10400f  | Nvidia RTX 3090    | 32 GB DDR4   | 1 TB M.2 SSD           | 2K 180 Hz        | 60+ |
 
 ## Necessary And Useful Applications
 
-Please ensure you have the latest .NET version installed and also [Visual C++ x64](https://aka.ms/vs/16/release/vc_redist.x64.exe):
-[https://dotnet.microsoft.com/download/dotnet/5.0/runtime](https://dotnet.microsoft.com/download/dotnet/5.0/runtime)
+Install the latest [Microsoft Visual C++ Redistributable (x64)](https://aka.ms/vc14/vc_redist.x64.exe), then restart your PC. Wabbajack ships with the .NET runtime it needs. If the install stops on texture conversion (texconv) errors, the [Wabbajack troubleshooting FAQ](https://wiki.wabbajack.org/user_documentation/Troubleshooting%20FAQ.html) says to also install the [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0).
 
 ## PageFile Configuration
 
@@ -76,19 +68,18 @@ Make sure to add your Starfield installation folder, your Wabbajack folder, and 
 </div>
 <div lang="fr" markdown="1">
 
-> Si l'espace requis vous pose problème, vous pouvez supprimer les téléchargements une fois l'installation terminée.
+> Si l'espace requis vous pose problème, vous pouvez supprimer les téléchargements une fois l'installation terminée. Vous pouvez aussi placer le dossier de téléchargement sur un autre disque. La FAQ de dépannage de Wabbajack conseille de garder 40 à 60 Go libres en plus de ces chiffres pendant l'installation.
 {: .note }
 
 | Configuration          | CPU        | GPU                | RAM          | Stockage               | Écran            | FPS |
 |------------------------|------------|--------------------|--------------|------------------------|------------------|-----|
-| **Config. Minimum**    | i5-9600k   | Nvidia RTX 2070    | 16 Go DDR4   | 500 Go SATA III SSD    | FHD 60 Hz        | 45  |
+| **Config. Minimum**    | i5-9600k   | Nvidia RTX 2070    | 16 Go DDR4   | SSD SATA, place ci-dessus | FHD 60 Hz        | 45  |
 | **Config. Recommandée**| i7-10700k  | Nvidia RTX 3080    | 32 Go DDR4   | 1 To M.2 SSD           | FHD 60 Hz        | 60  |
 | **Config. de l'Auteur**| i5-10400f  | Nvidia RTX 3090    | 32 Go DDR4   | 1 To M.2 SSD           | 2K 180 Hz        | 60+ |
 
 ## Applications Nécessaires et Utiles
 
-Assurez-vous d'avoir la dernière version de .NET installée ainsi que [Visual C++ x64](https://aka.ms/vs/16/release/vc_redist.x64.exe) :
-[https://dotnet.microsoft.com/download/dotnet/5.0/runtime](https://dotnet.microsoft.com/download/dotnet/5.0/runtime)
+Installez la dernière version de [Microsoft Visual C++ Redistributable (x64)](https://aka.ms/vc14/vc_redist.x64.exe), puis redémarrez votre PC. Wabbajack embarque le runtime .NET dont il a besoin. Si l'installation s'arrête sur des erreurs de conversion de textures (texconv), la [FAQ de dépannage de Wabbajack](https://wiki.wabbajack.org/user_documentation/Troubleshooting%20FAQ.html) conseille d'installer aussi le [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0).
 
 ## Configuration du Fichier d'Échange
 

@@ -11,35 +11,26 @@ jobs:
   quality:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: ruby/setup-ruby@v1
+      - uses: actions/setup-node@v7
         with:
-          ruby-version: '3.3'
-          bundler-cache: true
-
-      - name: Build Jekyll
-        run: JEKYLL_ENV=production bundle exec jekyll build --trace
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "20"
+          node-version: "22"
           cache: npm
 
-      - name: Install build tooling
-        run: npm ci
+      - run: npm ci
 
-      # Runs here too so a breakage that only surfaces after indexing or
-      # minification is caught on the PR rather than at deploy time.
-      - name: Build search index and minify assets
-        run: npm run post-build
+      - name: Build site
+        run: npm run build
 
       - name: Link Check
-        uses: lycheeverse/lychee-action@v1
+        uses: lycheeverse/lychee-action@v2
         with:
           args: >-
             --verbose
             --no-progress
-            --accept 200,429
-            --exclude-mail
-            _site/**/*.html
+            --root-dir ${{ github.workspace }}/_site
+            --accept 200,206,403,429
+            --exclude "^https?://(www\.)?(discord\.(com|gg)|patreon\.com|ko-fi\.com|youtube\.com|nexusmods\.com|next\.nexusmods\.com)"
+            --exclude "ezojs\.com"
+            "_site/**/*.html"

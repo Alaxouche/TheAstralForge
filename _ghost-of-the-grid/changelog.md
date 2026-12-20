@@ -6,8 +6,834 @@ nav_order: 2
 
 # Changelog
 
-In this section you will find changelogs for the modlist since its release. You can track down precisely everything that gets added, removed, fixed, tweaked and updated.
-<div style="margin-bottom: 1rem;"></div>
+<p><span lang="en">Every version of the list since its release: what was added, removed, fixed, tweaked and updated.</span><span lang="fr">Chaque version de la liste depuis sa sortie : ce qui a été ajouté, retiré, corrigé, ajusté et mis à jour.</span></p>
+
+<details markdown="1">
+<summary>v4.0.0.0 - November 20, 2026</summary>
+
+**Update Importance:** MAJOR  
+**NOT SAVE COMPATIBLE**  
+**Requires Cyberpunk 2077 patch 2.5** 
+
+___
+
+# Additions:
+- Added 10 New Quickhacks - Netrunner's Arsenal
+- Added Acceptable Loss - Full Story Combat Gig
+- Added Accidental fast travel bug fix
+- Added ACM - Appearance Creator Mod
+- Added Actual Chrome Compression
+- Added ACU - Character Preset Manager
+- Added Air Traffic Fix
+- Added Airdrop Crash Fix
+- Added Appearance Runtime Plugin
+- Added Attachment Compatibility
+- Added Authentic Shift Sound Mixer (Enhance Vehicle Audio and Radio EQs)
+- Added Better Phone UI - Messages and Contacts Overhaul - Photo Gallery
+- Added Black Chrome - Cyberware Expansion
+- Added BlackWall Knifes
+- Added Blackwall Takedown - New Quickhack
+- Added Blade Runner Ads
+- Added Blade Runner Font - Replacement
+- Added Blade Runner ringtone and SMS sound replacer
+- Added Blinking Death - Immersive V Death Cam
+- Added Blur Begone (Clear Materials)
+- Added Broken Screens And Signs Fix
+- Added Brutalist H10 Apartment - Minor Patches
+- Added Buckshot Boomstick - Custom Perk Tree for Shotguns
+- Added Bullet Ballet - Custom Perk Tree for Pistol Play
+- Added Car Selection Menu
+- Added City Turrets Unlocked
+- Added Crowd Voice Unlocked
+- Added Curbside - Improved Vehicle Summoning
+- Added Custom Perk Framework
+- Added Custom Weapon Colours
+- Added Cyber Rich Presence - Discord RPC
+- Added CyberBane - Reputation and Nemesis Overhaul
+- Added Cyberpsychosis Overdrive
+- Added DAISHO - Smart Grenade
+- Added Dark Future - Urban Survival Gameplay
+- Added Dark Future Core
+- Added Dash Fix
+- Added Dash Sound Remake (AudioXL)
+- Added Dead Ringer - Full story gig
+- Added Dead Shot - Custom Perk Tree for Snipers
+- Added Delamain Combat Mode
+- Added Description Revival
+- Added DistrictMemory
+- Added Double Jump Sound Remake (AudioXL)
+- Added Drone Companions Revamp (2.5)
+- Added Dual Wielding Fix
+- Added Dynamic City Density
+- Added E3 Menu Background
+- Added E3 Smart Windows
+- Added Eagul's Multicolored Hair Pack CCXL
+- Added Eden Plaza - Charter Hill Player Penthouse (World Builder)
+- Added Enter Blackwall - New Interactive Quickhack
+- Added Expanded Dual Wielding
+- Added Filter Saves by Lifepath and Type
+- Added First person running animation
+- Added Ford Hennessey VelociRaptor 6x6 (weaponized) - Remastered
+- Added Game 2.5 Load Game Menu QoL
+- Added Game v2.0 patch - No Forced Weapon On Carrying Bodies
+- Added Glamdoc Unlocked
+- Added Glen Apartment Corpo Elevator
+- Added Gorilla Arms Sound Remake (AudioXL)
+- Added Gravitas - New Custom Cyberware
+- Added Gravitational Force - New Quickhack
+- Added Guitar Gigs Across Night City
+- Added Hair 33 Sidecut Multicolour CCXL (Fem V)
+- Added Hangout Romances
+- Added Hothead Restored Gig (Cut Content Quest)
+- Added HUD Painter
+- Added I Love Adverts
+- Added Iconic Weapon Loadouts - Morgan Blackhand - Sympathy for the Devil
+- Added Identity Character Studio
+- Added Immersive Audio Distance
+- Added Immersive Helmet View
+- Added Immersive Injection Marks - Fading Injector Scars
+- Added Immersive Knockdown
+- Added Impact FX
+- Added Interior Audio
+- Added Jackie Car Shield E3 Restoration
+- Added Jig Jig Alley Facelift
+- Added Johnny Hair Collection - CCXL MCH
+- Added Join Trauma Team - AV Rescue Shifts
+- Added Judy Flirts on Dates
+- Added KAFU UI - HUD Painter preset
+- Added Katana Pack 2
+- Added Keep Drawing The Line (ricochet preview)
+- Added Kiroshi Optics Night Vision Mod
+- Added Light Candle For Johnny
+- Added LIPSTICK ENHANCER - Plumpy Lips - Misalignment Fix - Both V - NPCs
+- Added Local Shadows Flickering Fix
+- Added Lucy Apartment Remastered 2025 2.5 fix
+- Added LUT Switcher 2 (Custom Pack Support - LUT Adjustments - Hotkeys) - LUTs
+- Added Main Menu Backgrounds (Change Background - Make Your Own)
+- Added Malorian Arms CODA
+- Added Megabuilding H10 Window Garden
+- Added Menu Curator
+- Added Militech Anchor Nail Stake Gun
+- Added Militech M15
+- Added Militech WDG3
+- Added Missile Rain - New Cyberware And Quickhack
+- Added Modded Save Loading Screen Fix
+- Added More Useable Type 2067 Sight
+- Added More Vigilant Enemies
+- Added Much Better Contracts (Repeatable Gigs)
+- Added NCPD Prevention Police Enhancement
+- Added New Fixer - Hodan Warsame
+- Added Night City Glamdoc Colors
+- Added Night City Glass Impacts
+- Added NightCityDiary
+- Added NightCityTexts
+- Added No More Hard-coded Keybinds (Better Controls Menu continued)
+- Added NPCs use Turn Signals - (Traffic Immersion Patch)
+- Added Olymp Outfit
+- Added Perks And Skills Fixes
+- Added Playable Guitar Weapon - Play Your Songs
+- Added Projectile Launcher Sound Remake (AudioXL)
+- Added Quickhack Combos - 21 New Synergies
+- Added Quickhack Loadouts
+- Added Rasetsu Sound Remake (AudioXL)
+- Added Realistic Footprints
+- Added RedHttpClient
+- Added RedIMGRetriever
+- Added Regicide - King's Gun Edgerunners 2
+- Added Relentless Audio Addon
+- Added RELENTLESS-Live Dismemberment
+- Added Relic Enhanced
+- Added Remove Mods (mod.io) Menu and Mod Verification popup
+- Added RentDay
+- Added Respect Your Weapon 2.0
+- Added Return Imogen
+- Added Return Ticket - Full Story Gig
+- Added Ripperdoc Vendor UI Enhancements
+- Added Sanguine-A Blood Pool Simulation
+- Added Scanner Sound Remake (AudioXL)
+- Added Sea Wall Towers Detailed
+- Added Secret Ending Dialogue Highlighter
+- Added SFX Toggle (Mute Sounds and Combat Music)
+- Added Skillful (character progression - skill proficiency - character leveling - perk development - cyberware capacity)
+- Added Skillful Attributes (scale attributes with skill proficiencies)
+- Added Skyfall - Immersive AV Crash Events
+- Added Slaught-O-Matic Platinum
+- Added Slaught-O-Matic QoL
+- Added Sleeves
+- Added Slots Slots Slots - Cyberware Arms With Mod Slots
+- Added Slots Slots Slots - More Cyberdeck Quickhack Slots
+- Added Slots Slots Slots - More Weapon Mod Slots
+- Added Sound SFX Fixes
+- Added Specialized Ripperdocs
+- Added Spy in the Jungle - Mark Bana Holo Fix
+- Added Stand Still Please
+- Added Sybeeria Atelier
+- Added Tartarus - Custom Malorian 3516 (Blackwall)
+- Added The Getaway Turn Signals
+- Added Throwing Weapon Kerenzikov Fix
+- Added Thunderclap - New Quickhack
+- Added Torrent (Lightning with Physically Accurate Rain)
+- Added Trauma Team Response
+- Added Treason and Defy - Iconinc Nue
+- Added Unlock FrameGen sm86
+- Added Usable Umbrellas - Stay dry out there
+- Added Veegee Lingxiao Guard Outfit
+- Added Vehicle manufacturer fix
+- Added Wardrobe UI Improvements
+- Added Watson Tattoo Shops
+- Added Weapon Conditioning (Tier System Overhaul)
+- Added Weapon Loadouts
+- Added Weapon Skin Icons
+- Added Weapon Sound Remake (AudioXL)
+- Added WeatherExposure
+- Added Widow's Web - New Quickhack
+- Added World Builder
+- Added Zeusico's Atelier
+
+# Fixes and Tweaks:
+- Fixed stutters and instability
+- Fixed broken icons
+- Fixed crashes on character creation
+- Cleaned ALL broken mods 
+- New dashboard to choose your own settings
+- Better settings per profiles
+
+# Removals:
+- Removed 8ug8ear Romance Hangout Addon (Quest)
+- Removed A Moment of Contemplation - Cinematic Stillness HUD
+- Removed All Foods Cache - New Iconic Weapons
+- Removed Arasaka Kurogane
+- Removed Arasaka Weapons Pack
+- Removed Barbed Wire Knockout Effect Disabled
+- Removed Blade Runner 2049 Spinner (Weaponized)
+- Removed Casino Reforged (Access - fixes and miscs)
+- Removed Casino Reforged - Assets pack
+- Removed Casino Reforged - Phase 2 - Access road and entrance
+- Removed Choom Memory Booster
+- Removed Cinematic Immunity
+- Removed Cinematic Look
+- Removed CINO EBLC-CRAB 2042 (Garage)
+- Removed Compact Weapon Mod Slots - Better UI for Extra Attachments
+- Removed Cynosure Experimental Weapons
+- Removed Dedra's Truck Simulator (Convoy Delivery Mod)
+- Removed Dewdrop Inn Enhanced
+- Removed DigitalVixen Core
+- Removed Discord RPC 2
+- Removed Effects Rendering Fix
+- Removed Enhanced Auto Fixer Locations
+- Removed Enterable Interiors
+- Removed Extra Interiors
+- Removed Film Grain Fix
+- Removed Ford Hennessey VelociRaptor 6x6 (weaponized)
+- Removed FrameGen Ghosting 'Fix' for FSR 3.1 FG
+- Removed Gambling Props - Poker Chips and Playing Cards
+- Removed Green Health Icon (Bounce Back and Maxdoc)
+- Removed Hardcore Netrunning
+- Removed High Res Named NPCs AIO - MonstrrMagic Texture Series
+- Removed Horizon Sandstorm Flickering Fix
+- Removed Immersive Grenades
+- Removed Immersive Healing
+- Removed Immersive Hit
+- Removed Immersive Hit Sounds
+- Removed Immersive Scanner
+- Removed ImmersiveHUD
+- Removed Improved Vegetation LODs
+- Removed Know What You Say
+- Removed Light Beams Fix
+- Removed Low Life Effect
+- Removed Midnight Arms Gravemaker
+- Removed NCPD and MaxTac Spawn Tweak (District specific police behavior)
+- Removed Night City Skyscraper Rooftop Collision
+- Removed No More Menu Backgrounds
+- Removed Nue and Tamayura - Compact Edition
+- Removed Open Night City
+- Removed Pachinko Button - Gambling System
+- Removed Particles Flickering Fix (Watson)
+- Removed Playable Blackjack - Gambling System
+- Removed Playable Roulette - Gambling System
+- Removed Preem Menu (Background Blur - Pause Menu - Animated Snow)
+- Removed Punish Cruelty
+- Removed RAM bar fix
+- Removed Realistic Glass Damage
+- Removed Ripperdoc Cyberware Specializations
+- Removed RippersXL
+- Removed s-77 oni helmet
+- Removed Sandevistan CCXL Tattoo
+- Removed Skippy-chan
+- Removed Skippy-chan - Weapon Skin
+- Removed Stout From Behind
+- Removed Street Vendors
+- Removed Toasty Flamethrower
+- Removed Unity - Compact Edition V2
+- Removed Vanilla Rain Effect Fix
+- Removed VegaCPMods G-58 Dian
+- Removed VegaCPMods Katana
+- Removed VegaCPMods Knife
+- Removed VegaCPMods Leg Cyberware
+- Removed VegaCPMods Machete
+- Removed VegaCPMods Resources
+- Removed VegaCPMods Vendor
+- Removed Vehicle Navigation System (VNS)
+- Removed Weapon Sound Remake - AudioXL
+- Removed Welcome back my dear Skippy
+- Removed Who Was That Again
+
+# Updates:
+- Updated (Poser) Photo Mode-EX
+- Updated 4x Magazine Framework
+- Updated 4x Poster Framework
+- Updated 4x Vending Machine Framework
+- Updated 707 Tactical Virtual Atelier Store
+- Updated Advanced Crash Reporter
+- Updated Alternative Phone Icon
+- Updated Always First Equip
+- Updated Anti-Theft Measures - Vehicle Security
+- Updated Apartment Birds
+- Updated Apartment Toys
+- Updated Appearance Menu Mod
+- Updated ArchiveXL
+- Updated Audi R8 V10+
+- Updated Audioware
+- Updated AudioXL
+- Updated AudioXL - Equalizers - Volume - Mute
+- Updated Aurore Romanced (Lady Marmalade)
+- Updated Authentic Shift (QoL Gear Ratios Shifts Audio Sound ASMR and OPTIONAL Tuning System)
+- Updated Auto Drive Enhanced
+- Updated Ballistic Helmet Visor Down Masc V Reworked
+- Updated Better Leveling Addon - Graven's Attribute Expansion
+- Updated Better Leveling Addon - UI
+- Updated Better Quality Sort
+- Updated Better UI Character Lighting
+- Updated Big Hologram Ads
+- Updated Biotechnica Cache - New Iconic Weapons
+- Updated Black Budget Classified Limbs - Iconic Cyberarms Pack
+- Updated Blade Runner 2077 Proxima Edition V7900.0 Final Cut
+- Updated Bloat Begone (Remove Unwanted Menu Elements and Ads)
+- Updated Bolt Shot FX Reset Fix
+- Updated Canyon Bridge
+- Updated Canyon construction ramp
+- Updated Canyon Explorer
+- Updated Canyon Fixes
+- Updated Carmageddon 2077 (GoreRunner Addon)
+- Updated CCXL - More Cyberware
+- Updated CET Window Manager
+- Updated Chopper - New Custom Weapon
+- Updated Clear Windows
+- Updated Clear Windows - Cars Edition
+- Updated Codeware
+- Updated Computer Scrolling
+- Updated Crowd Props Restored
+- Updated Crowd Variety Restored
+- Updated Cutscene Weapon Swapper
+- Updated Cyber Engine Tweaks
+- Updated CyberMetrics - Ingame Performance Display
+- Updated Cyberware-EX
+- Updated Damage Scaling and Balance - Extended
+- Updated Database Fixes
+- Updated Decals Flickering Fix
+- Updated Deceptious Quest Core
+- Updated Dogtown Natural History Museum Enhanced
+- Updated Driver Spawn Distance Overhaul (No More Ghost Riders)
+- Updated Drug Dealer - Become a Kingpin
+- Updated Enhanced Air Traffic
+- Updated Enhanced Craft
+- Updated Environmental Weapon Handling
+- Updated Epistrophy Delamain Despawn Fix
+- Updated Equipment-EX
+- Updated EX-1 Energy Guns
+- Updated Examine Anything
+- Updated Exploded Vehicles Smoke Overhaul VFX
+- Updated Explosion Feedback
+- Updated Extra Hands (cyberware)
+- Updated Extra Iconics
+- Updated Fast Travel from anywhere to everywhere - Redscript
+- Updated Fast Travel Time
+- Updated Faster Vehicle Knockback Animation
+- Updated Filthy Access Points
+- Updated FindMyRide - Vehicle Search and Filter
+- Updated Finisher Overhaul
+- Updated Fixed NPC Vehicle Reactions
+- Updated Flaming Crotch Man Romanced
+- Updated Flashback Fixer
+- Updated FX Begone (Full Vignette Removal and Modular Effects Options)
+- Updated Game World Boundary Removed
+- Updated Gamepad Button Hold Indicator Fix
+- Updated General Shadows Fixes
+- Updated General Vehicles Fixes
+- Updated Ghost In the Mesh - Performance Meshes
+- Updated Glen Apartment Expanded - Redux
+- Updated Gone Away - Better Partner Suspended Behaviour
+- Updated GoreRunner (Blood and Carnage Overhaul)
+- Updated H10 Apartment Exterior Trash Remover
+- Updated Happier Tower Ending (Judy)
+- Updated Here's Brendan
+- Updated Highway H10 Rework
+- Updated HUD Fixes - fix disappearing HUD element and quest dialogs
+- Updated I Really Want to Stay at Your.. Dwelling
+- Updated Immersion Extension - Reed's Train Ambush Reminiscence
+- Updated Immersion Patch - Minor Activities Quest Fixes
+- Updated Immersion Patch - NCART Train Motion Fixes
+- Updated Immersive Explosion Decals
+- Updated Immersive Explosions
+- Updated Immersive Main Menu Audio - Music
+- Updated Immersive Night City Fixes
+- Updated Immersive Night City Fixes - CORE
+- Updated Immersive Rippers
+- Updated Immersive Rippers - Dogtown
+- Updated Immersive Road Crossing
+- Updated Improved Northside Motel
+- Updated Improved Vehicle Glass Destruction Effects
+- Updated Improved Vehicle Lights Draw Distance
+- Updated In Cold Blood - NPC Execution Fix
+- Updated In-World Navigation
+- Updated Informative Healthbar
+- Updated Inplace Streamingsectors Nulled
+- Updated Inside The Metro - Walk In Train Carriage
+- Updated Inventory Adjustments Hub
+- Updated Inventory Free View
+- Updated Japantown Apartment View Enhanced
+- Updated Japantown North Verticality Expanded
+- Updated Kabuki Gun Range Enhanced
+- Updated Kolac Expanded
+- Updated Kriostech Virtual Atelier
+- Updated Leaky Interiors Fixed
+- Updated Life Coach (Immersive Boost)
+- Updated Lifepath Bonuses and Gang-Corp Traits
+- Updated Limited HUD
+- Updated Load Begone
+- Updated Loot Icons Extension
+- Updated LUT Switcher 2 (Custom Pack Support - LUT Adjustments - Hotkeys)
+- Updated Manavortex Material Library
+- Updated Mancinella Suppressor
+- Updated Map Exit Nuclear Explosion Fix
+- Updated Map Waypoint Bug Fixes
+- Updated Mark To Sell
+- Updated Material and Texture Override (Crashes Resolved)
+- Updated Mazda MX-5 Miata - Addons
+- Updated Mechs of Night City
+- Updated Megingjord (hover legs cyberware)
+- Updated Melee Attack Variety
+- Updated Metro Pocket Guide
+- Updated Midnight Arms NYX-13
+- Updated Militech Regional Headquarters (Militech Tower)
+- Updated Mitsubishi Lancer Evo 9 MR - Addons
+- Updated Mod Configuration Menu
+- Updated Mod Settings
+- Updated More Weapon Filters
+- Updated Named Saves
+- Updated Native Interactions Framework
+- Updated Native Settings UI
+- Updated Native Settings UI Side Menu Add-on
+- Updated NC Fashion Virtual Atelier
+- Updated NC Mediascape Enhancer
+- Updated NCI Addon - Badlands and Pacifica
+- Updated NCPD Cache - New Iconic Weapons
+- Updated NCPD Fixes
+- Updated Need More Smoke FX
+- Updated Negative Balance - Full Story Gig
+- Updated New Game Plus - Native
+- Updated New Lifepath Intro - Fresh Start
+- Updated New Quest - Encore
+- Updated New Quest - One More Light
+- Updated NIGHT CITY ALIVE - Low Density
+- Updated Night City Cinematic Loading Screens
+- Updated Night City Flooded
+- Updated Night City Immersive Debris
+- Updated Night City Interactions - Core
+- Updated NightlyNow Core
+- Updated Nissan 350Z v2 - ArchiveXL
+- Updated Nissan GT-R 'Lone Wanderer'
+- Updated Nissan Skyline R31 GTS-R - ArchiveXL
+- Updated Nissan Skyline R32 - Addons
+- Updated Nitrous
+- Updated No Camera Auto Centering
+- Updated No Default Equipped Weapon In Inventory
+- Updated No More Milky Glass Plus Eyes AO
+- Updated No Shooting Delay
+- Updated Not So Good Draw Distance Mod
+- Updated Nova Optics (Vehicle Exposure Fix and Visuals Customization)
+- Updated NPC Actions Stutter Fix
+- Updated NPC CCXL Hair - Masc
+- Updated Nulled Angle Correction
+- Updated Numerals Get Commas
+- Updated Orbital Air Traffic Enhanced
+- Updated Osprey Expanded
+- Updated Outdoor V - City Camp
+- Updated Panam Romanced Enhanced
+- Updated Parking Spots Enhanced
+- Updated Perk Addition Framework
+- Updated Ping (Menu Search - Mod Support)
+- Updated Plan C
+- Updated Quadra Turbo-Z
+- Updated Quest Trigger Fixes (2.3 Supported)
+- Updated QuestGuide - Quest Overview with Native UI
+- Updated Quickhack Fixes
+- Updated Quickhack Hotkeys
+- Updated Radial Menu Upgrade for Idle-Computer-TV Anywhere mods
+- Updated RadioExt
+- Updated Rasetsu Expanded
+- Updated Ray Traced Lighting Fixes
+- Updated re INPUT Mod Loader
+- Updated Real Vendor Names
+- Updated Rebeccas Apartment DLC
+- Updated RED4ext
+- Updated RedData
+- Updated RedFileSystem
+- Updated RedFunctions
+- Updated RedLogger
+- Updated RedProfiler
+- Updated Redscript
+- Updated Redscript Configuration Framework
+- Updated RedWindows
+- Updated ReFRACT (Interior Vehicle Reflections - Material Refractions)
+- Updated ReImagined
+- Updated Reinforcements System
+- Updated ReLUX (Lighting Redux - Accurate Lighting)
+- Updated ReLUX Plus (Riders on the Storm)
+- Updated Rent a Hotel
+- Updated Rent a Motel
+- Updated Repeatable NCPD Gigs
+- Updated Replace Weapon Mods
+- Updated Reset Attributes always available - Redscript
+- Updated Rita Wheeler Romanced
+- Updated River Romanced Enhanced
+- Updated Road Name Sign Fixes and Additions
+- Updated RT(Ray Tracing) PT(Path Tracing) Contact Shadow FIX
+- Updated Running Man - New Sprinting Perks
+- Updated Sabbath7991 Weapon and Attachment Shops - Virtual Atelier
+- Updated Scannable Stash
+- Updated Second Heart Fix
+- Updated Set Bonuses
+- Updated Sheng Noods Ramenshop
+- Updated Shift (Customizable Dynamic Vehicle Camera)
+- Updated Silent Silencers and Throwing Knives
+- Updated Skip Unskippable Cutscenes Braindance Rides Dialogue Phone Calls - Speed Up Time Acceleration - Fast Quick Replay The Game - NPC Talk Faster
+- Updated Solvind EMKV90-TOR 2042 (Garage)
+- Updated Spawned NPC Post Combat Fix - Low Density
+- Updated SPLAT Physics Realistic Ragdoll Overhaul
+- Updated Stealthrunner - Stealth Gameplay Expansion
+- Updated Taxi Work in Night City
+- Updated The Nullifier
+- Updated The RVC00N Dumpster - Collarless CrystalJock Bomber (M-F) (GS) (AXL)
+- Updated The RVC00N Dumpster 2 - PinkyDude's Virtual Shop
+- Updated The RVC00N Dumpster 3 - PinkyDude's Virtual Atelier
+- Updated Thorton Merrimac Necromancer
+- Updated Time Dilation Overhaul
+- Updated Toyota Celica Supra A60 - ArchiveXL
+- Updated Toyota GT86 - Addons
+- Updated Traffic Radio Fix
+- Updated Trigger Mode Control
+- Updated True Flashlight - Immersive Tactical Lighting Gadget
+- Updated TV Anywhere
+- Updated TweakXL
+- Updated Undermine Quest Series
+- Updated Unequip unremovable scopes
+- Updated Untrack Quest Ultimate - No Main Quest re-tracking - No leftovers
+- Updated Use Your Fridge
+- Updated V's Edgerunners Mansion Reloaded
+- Updated V's Pacifica Cabana Hideout
+- Updated Valentino Chino Pants (Fem Masc - ArchiveXL)
+- Updated Vectors of Joi
+- Updated Veegee Baseball Cap Hair - CCXL - BOTH V
+- Updated Veegee Jewelry Shop
+- Updated VEEGEE SHOP 4
+- Updated Vehicle Destruction Mesh Fix
+- Updated Vehicle Handling Settings
+- Updated Vehicle Turret Core
+- Updated Virtual Atelier
+- Updated Virtual Car Dealer
+- Updated Virtual Car Dealer - Sorting
+- Updated Visual Effects Fixes
+- Updated Visual Holsters (Automatic Clothes Swap)
+- Updated Weapon and Scope Skin Changer Plus
+- Updated Weapon Handling Control
+- Updated Weather Condition - Dress for the Forecast
+- Updated Window Switcher
+- Updated Window Utils
+- Updated World Advert Configurator
+
+</details>
+
+<details markdown="1">
+<summary>v3.5.1.0 - October 21, 2026</summary>
+
+**Update Importance:** MINOR  
+**SAVE COMPATIBLE** 
+
+___
+
+# Additions:
+- Added 8ug8ear Romance Hangout Addon (Quest)
+- Added Black Budget Classified Limbs - Iconic Cyberarms Pack
+- Added Driver Spawn Distance Overhaul (No More Ghost Riders)
+- Added Realistic Glass Damage
+- Added Visual Effects Fixes
+
+# Removals:
+- Removed Immersive Relic malfunctions
+- Removed Virtual Atelier - Gender Filter and Crash Guard
+
+# Updates:
+- Updated Adaptive Sliders
+- Updated Always First Equip
+- Updated ArchiveXL
+- Updated Audi R8 V10+
+- Updated Better Quality Sort
+- Updated Codeware
+- Updated Crowd Umbrellas Restored
+- Updated FindMyRide - Vehicle Search and Filter
+- Updated Finisher Overhaul
+- Updated Ghost In the Mesh - Performance Meshes
+- Updated Gone Away - Better Partner Suspended Behaviour
+- Updated GoreRunner (Blood and Carnage Overhaul)
+- Updated Here's Brendan
+- Updated Mod Configuration Menu
+- Updated NC Fashion Virtual Atelier
+- Updated Nissan Skyline R34 V-Spec II - ArchiveXL
+- Updated Preem Hair (Optional Judy Hair Colors)
+- Updated QuestGuide - Quest Overview with Native UI
+- Updated Quickhack Fixes
+- Updated The RVC00N Dumpster 3 - PinkyDude's Virtual Atelier
+- Updated Time Dilation Overhaul
+- Updated TweakXL
+- Updated Vehicle Turret Core
+
+</details>
+
+<details markdown="1">
+<summary>v3.5.0.0 - October 18, 2026</summary>
+
+**Update Importance:** MAJOR  
+**NOT SAVE COMPATIBLE** 
+
+___
+
+# Additions:
+- Added AK-27
+- Added Alex Romanced
+- Added AudioXL
+- Added AudioXL - Equalizers - Volume - Mute
+- Added Authentic Shift (QoL Gear Ratios Shifts Audio Sound ASMR and OPTIONAL Tuning System)
+- Added Crowd Props Restored
+- Added Crowd Umbrellas Restored
+- Added DigitalVixen Core
+- Added Ghost In the Mesh - Performance Meshes
+- Added Immersive MaxTac
+- Added Night City Thunderstorms (WIP)
+- Added RT(Ray Tracing) PT(Path Tracing) Contact Shadow FIX
+- Added Vehicle Destruction Mesh Fix
+- Added Virtual Atelier - Gender Filter and Crash Guard
+- Added Vroom - Performance Meshes
+- Added Weapon Sound Remake - AudioXL
+
+# Removals:
+- Removed Actually Iconic Weapons - Bundle
+- Removed APEX - Sonora Canyon and Safehouse
+- Removed Blur Begone (Clear Materials with Refraction)
+- Removed Contacts Redux - Live Online Status Indicators - Improved Contact List UI - Visible Avatars - Smart Sorting - Phone UI Overhaul
+- Removed Environment Cast Raytraced Shadows From Original Geometry
+- Removed Garage (Customize - Claim - Sell - Repair - Swap)
+- Removed Garage Manager
+- Removed Immersion Patch - Cyberpunk Story Quest Fixes
+- Removed K's H10 Apartment Plus - Blade Runner 2049
+- Removed Law Enforcement Overhaul
+- Removed Law Enforcement Overhaul Improved
+- Removed Law Enforcement Overhaul Reset (Spawn Compatibility and MaxTac Rebalanced)
+- Removed Midnight Acquisition
+- Removed Nitrous Addon (Garage)
+- Removed Photomode UI Improvements
+- Removed Real Dual Wielding
+- Removed Requiem Revolver from RE9
+- Removed Ultrawide UI Overhaul (21x9 32x9 and more)
+
+# Updates:
+- Updated Advanced Crash Reporter
+- Updated Always First Equip
+- Updated Anti-Theft Measures - Vehicle Security
+- Updated Appearance Menu Mod
+- Updated Crowd Overlap - Duplication Fix
+- Updated Crowd Variety Restored
+- Updated Crowd Walks Restored
+- Updated Cyberpunk Bikes - Edge
+- Updated Cynosure Experimental Weapons
+- Updated Damage Scaling and Balance - Extended
+- Updated Drug Dealer - Become a Kingpin
+- Updated FX Begone (Full Vignette Removal and Modular Effects Options)
+- Updated Immersive Explosions
+- Updated Immersive Hit Sounds
+- Updated Improved Distant Shadows and Reflections
+- Updated Loot Icons Extension
+- Updated Manavortex Material Library
+- Updated Map Waypoint Bug Fixes
+- Updated Mechs of Night City
+- Updated NC Fashion Virtual Atelier
+- Updated NightlyNow Core
+- Updated Not So Good Draw Distance Mod
+- Updated Ping (Menu Search - Mod Support)
+- Updated Redscript Configuration Framework
+- Updated ReFRACT (Interior Vehicle Reflections - Material Refractions)
+- Updated Rent a Motel
+- Updated Sabbath7991 Weapon and Attachment Shops - Virtual Atelier
+- Updated SPLAT Physics Realistic Ragdoll Overhaul
+- Updated The Fifth Element Collection (M-F) (GS) (AXL)
+- Updated The RVC00N Dumpster - Stinky Croptop (M-F) (GS) (AXL)
+- Updated The RVC00N Dumpster - Stinky Slashed Top (M-F) (GS) (AXL)
+- Updated Vehicle Turret Core
+- Updated Virtual Car Dealer - Sorting
+- Updated Weapon and Scope Skin Changer Plus
+- Updated Weather Condition - Dress for the Forecast
+
+</details>
+
+<details markdown="1">
+<summary>v3.4.0.0 - October 12, 2026</summary>
+
+**Update Importance:** MAJOR  
+**NOT SAVE COMPATIBLE** 
+
+___
+
+# Additions:
+- Added Actually Iconic Weapons - Bundle
+- Added Advanced Crash Reporter
+- Added Arasaka Weapons Pack
+- Added Character Creator UI Improvements
+- Added Cinematic Look
+- Added CINO EBLC-CRAB 2042 (Garage)
+- Added Crowd Overlap - Duplication Fix
+- Added Crowd Variety Restored
+- Added Crowd Walks Restored
+- Added Cynosure Experimental Weapons
+- Added Ducati 916
+- Added Dynamic CrashCam
+- Added Enterable Interiors
+- Added FindMyRide - Vehicle Search and Filter
+- Added Immersion Extension - Reed's Train Ambush Reminiscence
+- Added Inventory Free View
+- Added Inventory Scroll Fix
+- Added Japantown North Verticality Expanded
+- Added Lightning Breaks Sky Ads Fix
+- Added Mechs of Night City
+- Added Melee Attack Speed Cap Fix
+- Added Melee Attack Variety
+- Added NIGHT CITY ALIVE - Low Density
+- Added Nissan Skyline R31 GTS-R - Addons
+- Added Nitrous Addon (Garage)
+- Added Open Night City
+- Added Photomode UI Improvements
+- Added Ping (Menu Search - Mod Support)
+- Added QuestGuide - Quest Overview with Native UI
+- Added re INPUT Mod Loader
+- Added Real Dual Wielding
+- Added Realistic NPC FOV
+- Added RedProfiler
+- Added ReFRACT (Interior Vehicle Reflections - Material Refractions)
+- Added Shotgun Shell Eject Fix
+- Added Solvind EMKV90-TOR 2042 (Garage)
+- Added Stamina Regen Fixes
+- Added The Grid (Custom Street Light Hours - Weather Effects - Blackouts)
+- Added Traffic Radio Fix
+- Added Ultrawide UI Overhaul (21x9 32x9 and more)
+- Added Vehicle Turret Core
+- Added Weapon and Scope Skin Changer Plus
+
+# Fixes and Tweaks:
+- Fixed crashes on new game
+- Fixed many issues caused by real problematic mods
+- Fixed stutters and latency
+- Fixed annoying auto climb near obstacles
+
+# Removals:
+- Removed ACU - Character Preset Manager
+- Removed Adaptive Traffic Headlights
+- Removed Ah shit. Here we go again
+- Removed Authentic Shift (QoL Gear Ratios Shifts Audio Sound ASMR and OPTIONAL Tuning System)
+- Removed Badlands Train
+- Removed Butchers Of Night City
+- Removed Climb Anywhere
+- Removed Cop Killer
+- Removed Custom Map Markers
+- Removed Drive an Aerial Vehicle - Flight Mod Using AV and Helicopter
+- Removed Factions Evolved - Addons
+- Removed GHOST UI (HUD Painter)
+- Removed Hair Profiles CCXL
+- Removed HUD Painter
+- Removed Hyst Hair Collection - CCXL
+- Removed Immersive First Person
+- Removed Immersive Launcher
+- Removed Input Loader
+- Removed Misc NC Fixes - Minor Patches
+- Removed NCARTS lower and upper rail
+- Removed Night City harbor trains
+- Removed NIGHT CITY SKIES
+- Removed Night City Traffic Overhaul - Addons
+- Removed No-Tell Motel Upper Floors Unlocked
+- Removed Overclocked Lynx Paws - Wall Run Climb Jump Roll
+- Removed Step Up Anywhere
+- Removed Tasha Cyber Arms CCXL
+- Removed Vault Anywhere
+- Removed Wolfcut Hair Collection - CCXL
+
+# Updates:
+- Updated Always First Equip
+- Updated Anti-Theft Measures - Vehicle Security
+- Updated Appearance Menu Mod
+- Updated ArchiveXL
+- Updated Blur Begone (Clear Materials with Refraction)
+- Updated Chevrolet Camaro SS JL4
+- Updated Chopper - New Custom Weapon
+- Updated CyberMetrics - Ingame Performance Display
+- Updated Drug Dealer - Become a Kingpin
+- Updated Explosion Knockback and Ragdoll Overhaul
+- Updated Fluff Vendor Fixes
+- Updated FX Begone (Full Vignette Removal and Modular Effects Options)
+- Updated Garage (Customize - Claim - Sell - Repair - Swap)
+- Updated General Vehicles Fixes
+- Updated Glen Apartment Expanded - Redux
+- Updated Honda CRX Mugen
+- Updated Immersion Patch - Cyberpunk Story Quest Fixes
+- Updated Immersive Explosions
+- Updated Immersive Hit Sounds
+- Updated Immersive Night City Fixes
+- Updated Immersive Road Crossing
+- Updated Immersive Scanner
+- Updated ImmersiveHUD
+- Updated Jarngreipr (Lightning Projectile Launcher)
+- Updated Lamborghini Murcielago SV
+- Updated Life Coach (Immersive Boost)
+- Updated Mazda MX-5 Miata
+- Updated Mitsubishi Lancer Evo 9 MR
+- Updated NC Fashion Virtual Atelier
+- Updated NightlyNow Core
+- Updated Nissan 350Z v2 - Addons
+- Updated Nissan Silvia S15
+- Updated Nissan Skyline R32
+- Updated Nissan Skyline R33
+- Updated Nissan Skyline R34 V-Spec II - ArchiveXL
+- Updated Punish Cruelty
+- Updated Quickhack Fixes
+- Updated Radial Menu Upgrade for Idle-Computer-TV Anywhere mods
+- Updated RedFunctions
+- Updated Redscript Configuration Framework
+- Updated RedWindows
+- Updated Sabbath7991 Weapon and Attachment Shops - Virtual Atelier
+- Updated SPLAT Physics Realistic Ragdoll Overhaul
+- Updated Street Location System (API)
+- Updated The Nullifier
+- Updated The RVC00N Dumpster 3 - PinkyDude's Virtual Atelier
+- Updated Top Secret V12 Supra
+- Updated Toyota Celica Supra A60 - Addons
+- Updated Toyota GT86
+- Updated True Flashlight - Immersive Tactical Lighting Gadget
+- Updated Unequip unremovable scopes
+- Updated Unlocked Attachments - CET
+- Updated VEEGEE SHOP 4
+- Updated VegaCPMods Resources
+- Updated Vehicle Navigation System (VNS)
+- Updated Window Switcher
+- Updated Window Utils
+
+</details>
 
 <details markdown="1">
 <summary>v3.3.0.0 - September 24, 2026</summary>
@@ -18,30 +844,30 @@ In this section you will find changelogs for the modlist since its release. You 
 ___
 
 ### Added
-- Aerial Takedowns Fix — 1.0.1.0
-- Arasaka Kurogane — 1.3.0.0
-- Badlands Train — 2.0.0.0
-- Basilisk Shadows Fix game 2.x — 1.0.0.0
-- Character Rendering Editor - Real-time Control on Skin Hair Eyes for more Realistic Shaders - Cyber Engine Tweaks — 3.0.0.0
-- CyberMetrics - Ingame Performance Display — 1.2.0.0
-- Enemy Melee Moves Unlocked — 1.0.0.0
-- Fast Travel Hologram - Big Brother — 1.0.0.0
-- Garage (Customize - Claim - Sell - Repair - Swap) — 1.0.4.0s
-- Garage Manager — 1.0.0.0
-- Immersive Explosion Decals — 2.0.0.0
-- Immersive Scanner — 1.2.0.0
-- ImmersiveHUD — 1.8.0.0
-- Input Loader — 0.2.3.0
-- Life Coach (Immersive Boost) — 1.0.0.0
-- Low Life Effect — 1.0.0.0
-- NCARTS lower and upper rail — 1.0.0.0
-- New Game Plus - Native — 1.3.2.0
-- Night City harbor trains — 1.0.0.0
-- No-Tell Motel Upper Floors Unlocked — 1.1.1.0
-- RedLogger — 1.4.1.0
-- Second Heart Resurrect Fix — 1.0.0.0
-- Vehicle Core — 1.0.0.0
-- XUtils — 1.0.2.0
+- Aerial Takedowns Fix (1.0.1.0)
+- Arasaka Kurogane (1.3.0.0)
+- Badlands Train (2.0.0.0)
+- Basilisk Shadows Fix game 2.x (1.0.0.0)
+- Character Rendering Editor - Real-time Control on Skin Hair Eyes for more Realistic Shaders - Cyber Engine Tweaks (3.0.0.0)
+- CyberMetrics - Ingame Performance Display (1.2.0.0)
+- Enemy Melee Moves Unlocked (1.0.0.0)
+- Fast Travel Hologram - Big Brother (1.0.0.0)
+- Garage (Customize - Claim - Sell - Repair - Swap) (1.0.4.0s)
+- Garage Manager (1.0.0.0)
+- Immersive Explosion Decals (2.0.0.0)
+- Immersive Scanner (1.2.0.0)
+- ImmersiveHUD (1.8.0.0)
+- Input Loader (0.2.3.0)
+- Life Coach (Immersive Boost) (1.0.0.0)
+- Low Life Effect (1.0.0.0)
+- NCARTS lower and upper rail (1.0.0.0)
+- New Game Plus - Native (1.3.2.0)
+- Night City harbor trains (1.0.0.0)
+- No-Tell Motel Upper Floors Unlocked (1.1.1.0)
+- RedLogger (1.4.1.0)
+- Second Heart Resurrect Fix (1.0.0.0)
+- Vehicle Core (1.0.0.0)
+- XUtils (1.0.2.0)
 
 ### Fixes and Tweaks:
 - Fixed installation issues due to a mod under moderation
@@ -132,41 +958,41 @@ ___
 - Zenitex Turtleneck Jacket - ArchiveXL
 
 ### Updated
-- 3D World Map Fixed — 1.4.0.0 → 1.5.0.0
-- Adaptive Sliders — 2024.0.0.0-06-10 → 20260912.0.0.0
-- Bikes of the Dark Future --- Arch V4 — 1.0.0.0 → 1.3.0.0
-- Blur Begone (Clear Materials with Refraction) — 1.26.0.0 → 1.26.1.0
-- Cinematic Immunity — 20260803.0.0.0 → 20260910.0.0.0
-- Codeware — 1.20.3.0 → 1.20.5.0
-- Drive an Aerial Vehicle - Flight Mod Using AV and Helicopter — 3.2.1.0 → 3.2.2.0
-- Engine Oil - Ultra — 4.5.1.0 → 4.5.1.0 (Nexus file 127103 → 127105)
-- Environment Textures Overhaul - ETO — 1.3.0.0 → 1.31.0.0
-- Explosion Feedback — 2.11.0.0 → 3.1.0.0
-- FlowerShop - Virtual Atelier Store — 1.12.10.0 → 1.12.11.0
-- General Vehicles Fixes — 2.81.0.0 → 2.83.0.0
-- Immersion Patch - Cyberpunk Story Quest Fixes — 1.17.0.0 → 1.18.0.0
-- Immersive Explosions — 1.1.1.0 → 1.1.2.0a
-- Informative Healthbar — 1.11.3.0 → 1.12.1.0
-- Jackie's Machete - New Iconic Weapon — 1.0.1.0 → 1.0.2.0
-- LNCLN KONTINENTAL — 2.0.0.0 → 3.0.0.0
-- Mod Configuration Menu — 0.10.2.0 → 0.10.3.0
-- NC Fashion Virtual Atelier — 10.1.0.0.f → 10.1.0.0.h
-- Negative Balance - Full Story Gig — 2.1.0.0 → 2.3.0.0
-- NIGHT CITY SKIES — 2.5.5.0 → 2.5.6.0
-- NPC Actions Stutter Fix — 0.1.0.0 → 0.11.0.0
-- RadioExt — 2.81.0.0 → 2.91.0.0
-- RedFunctions — 0.10.0.0 → 0.13.0.0
-- Redscript Configuration Framework — 2.1.6.0 → 3.0.0.0
-- RedWindows — 2.0.1.0 → 2.2.0.0
-- Road Name Sign Fixes and Additions — 1.0.0.0 → 2.0.0.0
-- Sabbath7991 Weapon and Attachment Shops - Virtual Atelier — 1.80.0.0 → 1.82.0.0
-- Scannable Stash — 1.1.0.0 → 1.1.1.0
-- Set Bonuses — 2.3.5.0u4 → 2.3.5.0u5
-- Street Location System (API) — 1.2.0.0 → 1.2.1.0
-- The Nullifier — 1.4.3.0 → 1.4.4.0
-- Toyota Celica Supra A60 - ArchiveXL — 1.0.0.0 → 1.0.2.0
-- VEEGEE SHOP 4 — 1.0.7.0 → 1.0.8.0
-- Vehicle Navigation System (VNS) — 1.7.0.0 → 1.7.3.0
+- 3D World Map Fixed (1.4.0.0 → 1.5.0.0)
+- Adaptive Sliders (2024.0.0.0-06-10 → 20260912.0.0.0)
+- Bikes of the Dark Future --- Arch V4 (1.0.0.0 → 1.3.0.0)
+- Blur Begone (Clear Materials with Refraction) (1.26.0.0 → 1.26.1.0)
+- Cinematic Immunity (20260803.0.0.0 → 20260910.0.0.0)
+- Codeware (1.20.3.0 → 1.20.5.0)
+- Drive an Aerial Vehicle - Flight Mod Using AV and Helicopter (3.2.1.0 → 3.2.2.0)
+- Engine Oil - Ultra (4.5.1.0 → 4.5.1.0, Nexus file 127103 → 127105)
+- Environment Textures Overhaul - ETO (1.3.0.0 → 1.31.0.0)
+- Explosion Feedback (2.11.0.0 → 3.1.0.0)
+- FlowerShop - Virtual Atelier Store (1.12.10.0 → 1.12.11.0)
+- General Vehicles Fixes (2.81.0.0 → 2.83.0.0)
+- Immersion Patch - Cyberpunk Story Quest Fixes (1.17.0.0 → 1.18.0.0)
+- Immersive Explosions (1.1.1.0 → 1.1.2.0a)
+- Informative Healthbar (1.11.3.0 → 1.12.1.0)
+- Jackie's Machete - New Iconic Weapon (1.0.1.0 → 1.0.2.0)
+- LNCLN KONTINENTAL (2.0.0.0 → 3.0.0.0)
+- Mod Configuration Menu (0.10.2.0 → 0.10.3.0)
+- NC Fashion Virtual Atelier (10.1.0.0.f → 10.1.0.0.h)
+- Negative Balance - Full Story Gig (2.1.0.0 → 2.3.0.0)
+- NIGHT CITY SKIES (2.5.5.0 → 2.5.6.0)
+- NPC Actions Stutter Fix (0.1.0.0 → 0.11.0.0)
+- RadioExt (2.81.0.0 → 2.91.0.0)
+- RedFunctions (0.10.0.0 → 0.13.0.0)
+- Redscript Configuration Framework (2.1.6.0 → 3.0.0.0)
+- RedWindows (2.0.1.0 → 2.2.0.0)
+- Road Name Sign Fixes and Additions (1.0.0.0 → 2.0.0.0)
+- Sabbath7991 Weapon and Attachment Shops - Virtual Atelier (1.80.0.0 → 1.82.0.0)
+- Scannable Stash (1.1.0.0 → 1.1.1.0)
+- Set Bonuses (2.3.5.0u4 → 2.3.5.0u5)
+- Street Location System (API) (1.2.0.0 → 1.2.1.0)
+- The Nullifier (1.4.3.0 → 1.4.4.0)
+- Toyota Celica Supra A60 - ArchiveXL (1.0.0.0 → 1.0.2.0)
+- VEEGEE SHOP 4 (1.0.7.0 → 1.0.8.0)
+- Vehicle Navigation System (VNS) (1.7.0.0 → 1.7.3.0)
 
 </details>
 

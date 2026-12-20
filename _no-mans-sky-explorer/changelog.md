@@ -6,8 +6,175 @@ nav_order: 2
 
 # Changelog
 
-In this section you will find changelogs for the modlist since its release. You can track down precisely everything that gets added, removed, fixed, tweaked and updated.
-<div style="margin-bottom: 1rem;"></div>
+<p><span lang="en">Every version of the list since its release: what was added, removed, fixed, tweaked and updated.</span><span lang="fr">Chaque version de la liste depuis sa sortie : ce qui a été ajouté, retiré, corrigé, ajusté et mis à jour.</span></p>
+
+<details markdown="1">
+<summary>v3.1.0.0 - November 20, 2026</summary>
+  
+**Update Importance:** MEDIUM  
+**SAVE COMPATIBLE**  
+
+---
+
+### Additions:
+- Added Corvette Ramp Control Switches
+- Added DIABLO'S BLACK HOLE
+- Added Faster Scanning
+- Added Helpful Descriptions
+- Added Immersive Teleport (Teleport Costs - Hardcore)
+- Added Instant Text Display - ITD
+- Added Large Corvette Station Exit Clearance
+- Added Nomad Biomes - Modpack (formerly Lasagna)
+- Added Renewed Loading Screens
+- Added zBest Station
+
+### Removals:
+- Removed BLACKHOLE
+
+### Updates:
+- Updated All Refiner and Cooking Recipes in the Wiki
+- Updated Astroport - Better Trading Posts
+- Updated Better Rewards
+- Updated BG Dark UI and Fonts
+- Updated Cockpit Beam Down Buttons
+- Updated Colorized Diamond Non-Building Icons
+- Updated Colossal Corvette build area
+- Updated Convenient Corvette Teleporters
+- Updated Exosolar's and Babs' Beyond Base Building
+- Updated Fast Refiners
+- Updated Keep Gifting
+- Updated Let It Snow
+- Updated Lunatus (distant worlds)
+- Updated Mining Multiplier
+- Updated Mission Timer Redux - MTR
+- Updated More Materials
+- Updated More Words
+- Updated Nebulant Nebulae
+- Updated Nubilus (cloud overhaul)
+- Updated Pre-release Crystals
+- Updated Renewed Riddles
+- Updated reQuick
+- Updated Ship Hunting Quick Actions
+- Updated Snappy Industry
+- Updated Stellarum
+- Updated zBest Freighter
+- Updated zBest Weapon Rack
+- Updated zBridge Terminal
+- Updated zStarship Outfitter
+
+</details>
+
+<details markdown="1">
+<summary>v3.0.2.0 - October 20, 2026</summary>
+  
+**Update Importance:** MINOR  
+**SAVE COMPATIBLE**  
+
+---
+
+### Additions:
+- Added gBase Sleepy-Time Bed
+- Added gBase Sleepy-Time Corvette Bunk
+- Added gShip Corvette Medbay Bacta Tank
+
+### Updates:
+- Updated Actually Extreme Gas Giants
+- Updated Lunatus (distant worlds)
+- Updated Nubilus (cloud overhaul)
+- Updated Stellarum
+- Updated Waterless Hot n Dry Planets
+
+</details>
+
+<details markdown="1">
+<summary>v3.0.1.0 - October 11, 2026</summary>
+  
+**Update Importance:** MINOR  
+**SAVE COMPATIBLE**  
+
+---
+
+### Additions:
+- Added Distant Asteroid Box Fix
+
+### Fixes and Tweaks:
+- Fixed overbright cabinet lighting
+- Fixed slow movement
+- Fixed some gameplay annoyment caused by Parallel Universe
+- FIxed ugly astroid boxes
+
+### Removals:
+- Removed Parallel Universe
+- Removed Balanced MT Cabinet Lighting
+
+### Updates:
+- Updated Lush Always Have Water
+- Updated Nubilus (cloud overhaul)
+- Updated Parallel Universe - Cosmos
+- Updated Snappy Industry
+- Updated Stellarum
+
+</details>
+
+<details markdown="1">
+<summary>v3.0.0.0 - October 06, 2026</summary>
+  
+**Update Importance:** MAJOR  
+**NOT SAVE COMPATIBLE**  
+
+---
+
+### Additions:
+- Added Actually Extreme Gas Giants
+- Added All Refiner and Cooking Recipes in the Wiki
+- Added Alternative Falling animation
+- Added ANALOGUE - Exosuit Voice Overhaul
+- Added BLACKHOLE
+- Added Clean Paint for Starships
+- Added Colossal Corvette build area
+- Added Exosolar's and Babs' Asteroid Ribbons
+- Added Fancy Discovery Message
+- Added Fine LOD
+- Added Huge Props Activated
+- Added Lunatus (distant worlds)
+- Added Lush Always Have Water
+- Added Nebulant Nebulae
+- Added NMS BootSkip
+- Added No Atmosphere No Dust (and No Fog) II
+- Added No Man's Sound - An Experimental Audio Overhaul
+- Added Nubilus (cloud overhaul)
+- Added Parallel Universe - Cosmos
+- Added Pre-release Crystals
+- Added Star Wars style warp
+- Added Stellarum
+- Added Waterless Hot n Dry Planets
+- Added zDim Containers
+
+# Fixes and Tweaks:
+- Fixed the last broken mods
+- Reworked the whole visual system
+  
+### Removals:
+- Removed Cloud Tweaks
+- Removed Instant Text Display - ITD
+- Removed Less Annoying Photomode
+- Removed New Warps
+- Removed Snow Color Match
+
+### Updates:
+- Updated Better Rewards
+- Updated Better Station LOD
+- Updated BG Dark UI and Fonts
+- Updated Draw Distance Ground Objects (LOD)
+- Updated Exosolar's and Babs' Beyond Base Building
+- Updated Mining Multiplier
+- Updated Unpredictable Shelters
+- Updated Vile Brood Salvageable Scrap Icon Fix
+- Updated zCamera Corvette
+- Updated zCrazy Colossus
+- Updated zFlatbed Friction
+
+</details>
 
 <details markdown="1">
 <summary>v2.0.1.0 - September 21, 2026</summary>

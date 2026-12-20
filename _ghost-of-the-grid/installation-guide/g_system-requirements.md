@@ -1,6 +1,6 @@
 ---
 layout: skyground_readme
-title: System Requirement
+title: System Requirements
 parent: Installation Guide
 nav_order: 1
 ---
@@ -32,17 +32,10 @@ Comme Ghost of the Grid est une modlist axée sur les graphismes, vous devez dis
 
 </div>
 
-<div class="modlist-size" data-modlist-size data-modlist-source="https://raw.githubusercontent.com/Alaxouche/Wunduniik/main/modlist.json" data-modlist-title="Ghost of the Grid">
-   <strong>Space required:</strong>
-   <span data-modlist-total>Loading...</span> total,
-   including <span data-modlist-install>Loading...</span> for install
-   and <span data-modlist-download>Loading...</span> for downloads.
-   <span data-modlist-version hidden>Version</span>
+<div class="modlist-size">
+<p lang="en"><strong>Space required:</strong> <span data-modlist-total>Loading...</span> in total, including <span data-modlist-install>Loading...</span> for the install and <span data-modlist-download>Loading...</span> for the downloads.</p>
+<p lang="fr"><strong>Espace nécessaire :</strong> <span data-modlist-total>Loading...</span> au total, dont <span data-modlist-install>Loading...</span> pour l'installation et <span data-modlist-download>Loading...</span> pour les téléchargements.</p>
 </div>
-
-<noscript>
-   <p><strong>Space required:</strong> 90 GB total (approx. 65 GB install + 25 GB downloads).</p>
-</noscript>
 
 <div lang="en" markdown="1">
 
@@ -51,22 +44,19 @@ Comme Ghost of the Grid est une modlist axée sur les graphismes, vous devez dis
 
 | Configuration         | CPU        | GPU                | RAM          | Storage                | Display          | FPS |
 |-----------------------|------------|--------------------|--------------|------------------------|------------------|-----|
-| **Minimum Specs**     | i5-7600k   | Nvidia GTX 2080    | 16 GB DDR4   | 500 GB SATA II SSD     | FHD 60 Hz        | 45  |
+| **Minimum Specs**     | i5-7600k   | Nvidia RTX 2080    | 16 GB DDR4   | SATA SSD, space above  | FHD 60 Hz        | 45  |
 | **Recommended Specs** | i7-9700k   | Nvidia RTX 3060 Ti | 32 GB DDR4   | 1 TB SATA III/M.2 SSD  | FHD 60 Hz        | 60  |
 | **Author's Specs**    | i5-10400f  | Nvidia RTX 3090    | 32 GB DDR4   | 1 TB M.2 SSD           | 2K 180 Hz        | 60+ |
 
 ## Necessary And Useful Applications
 
-Please ensure you have the latest .NET version installed:
-[https://dotnet.microsoft.com/download/dotnet/5.0/runtime](https://dotnet.microsoft.com/download/dotnet/5.0/runtime), and also [Visual C++ x64](https://aka.ms/vs/16/release/vc_redist.x64.exe).
+Wabbajack ships with the .NET runtime it needs: you don't have to install .NET separately.
 
-<p align="center">
-     <img src="https://raw.githubusercontent.com/Lost-Outpost/lost-legacy/main/images/microsoft-net-5-0-installation.png" >
-</p>
+Install the latest [Microsoft Visual C++ Redistributable (x64)](https://aka.ms/vc14/vc_redist.x64.exe), the permanent link Microsoft gives for the current version.
 
 ## PageFile Configuration
 
-<img align="right" src="https://static.wixstatic.com/media/579922_da459dcbe3be46ad934f5ed3d962eca8~mv2.png/v1/fill/w_384,h_587,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e692b4cc9e2a94f37eec075d05c81bdd2d2a925dbf55944e1d2abfb660ab6d0f.png" alt="image" />
+<img src="/assets/Images/guides/da459dcbe3be46ad934f5ed3d962eca8-e9c33a.webp" alt="Windows Virtual Memory window: custom size, initial 20480 MB and maximum 40960 MB on drive C" width="891" height="1360">
 
 **Bigger Cyberpunk modlists** need a lot of memory. **Never disable the pagefile.**
 
@@ -81,10 +71,10 @@ Please ensure you have the latest .NET version installed:
 
 ## Exclusions and AntiVirus
 
-<img align="right" src="https://static.wixstatic.com/media/579922_1d3150dfc46844dfaf1d657e56c723d3~mv2.jpg/v1/fill/w_396,h_478,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/579922_1d3150dfc46844dfaf1d657e56c723d3~mv2.jpg" alt="image" />
+<img src="/assets/Images/guides/1d3150dfc46844dfaf1d657e56c723d3-39fd15.webp" alt="Windows Exploit protection, program settings for GoaT.exe: Code integrity guard and Control flow guard overrides" width="527" height="634">
 
-- Exclude **1)** `gamename.exe`, **2)** the game folder, and **3)** the shader cache folder from antivirus
-- Exclude from Control Flow Guard: Start → **Exploit Protection** → **Program Settings** → Add **Cyberpunk2077.exe** → **Control flow guard (CFG)** → **Override** → **Off**
+- Exclude **1)** `Cyberpunk2077.exe` (in `bin\x64` of the game folder), **2)** the game folder, **3)** the Ghost of the Grid install and downloads folders, and **4)** the shader cache folder from antivirus
+- Exclude from Control Flow Guard: Start → **Exploit Protection** → **Program Settings** → Add **Cyberpunk2077.exe** → **Control flow guard (CFG)** → **Override** → **Off**. The screenshot shows these settings for another program: use `Cyberpunk2077.exe`.
 
 </div>
 <div lang="fr" markdown="1">
@@ -94,22 +84,19 @@ Please ensure you have the latest .NET version installed:
 
 | Configuration          | CPU        | GPU                 | RAM          | Stockage               | Écran            | FPS |
 |------------------------|------------|---------------------|--------------|------------------------|------------------|-----|
-| **Config. Minimum**    | i5-7600k   | Nvidia GTX 2080     | 16 Go DDR4   | 500 Go SATA II SSD     | FHD 60 Hz        | 45  |
+| **Config. Minimum**    | i5-7600k   | Nvidia RTX 2080     | 16 Go DDR4   | SSD SATA, place ci-dessus | FHD 60 Hz        | 45  |
 | **Config. Recommandée**| i7-9700k   | Nvidia RTX 3060 Ti  | 32 Go DDR4   | 1 To SATA III/M.2 SSD  | FHD 60 Hz        | 60  |
 | **Config. de l'Auteur**| i5-10400f  | Nvidia RTX 3090     | 32 Go DDR4   | 1 To M.2 SSD           | 2K 180 Hz        | 60+ |
 
 ## Applications Nécessaires et Utiles
 
-Assurez-vous d'avoir la dernière version de .NET installée :
-[https://dotnet.microsoft.com/download/dotnet/5.0/runtime](https://dotnet.microsoft.com/download/dotnet/5.0/runtime), ainsi que [Visual C++ x64](https://aka.ms/vs/16/release/vc_redist.x64.exe).
+Wabbajack embarque le runtime .NET dont il a besoin : inutile d'installer .NET à part.
 
-<p align="center">
-     <img src="https://raw.githubusercontent.com/Lost-Outpost/lost-legacy/main/images/microsoft-net-5-0-installation.png" >
-</p>
+Installez la dernière version de [Microsoft Visual C++ Redistributable (x64)](https://aka.ms/vc14/vc_redist.x64.exe), le lien permanent fourni par Microsoft pour la version actuelle.
 
 ## Configuration du Fichier d'Échange
 
-<img align="right" src="https://static.wixstatic.com/media/579922_da459dcbe3be46ad934f5ed3d962eca8~mv2.png/v1/fill/w_384,h_587,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e692b4cc9e2a94f37eec075d05c81bdd2d2a925dbf55944e1d2abfb660ab6d0f.png" alt="image" />
+<img src="/assets/Images/guides/da459dcbe3be46ad934f5ed3d962eca8-e9c33a.webp" alt="Fenêtre Mémoire virtuelle de Windows : taille personnalisée, initiale 20480 Mo et maximale 40960 Mo sur le lecteur C" width="891" height="1360">
 
 **Les grandes modlists Cyberpunk** nécessitent beaucoup de mémoire. **Ne désactivez jamais le fichier d'échange.**
 
@@ -124,9 +111,9 @@ Assurez-vous d'avoir la dernière version de .NET installée :
 
 ## Exclusions et Antivirus
 
-<img align="right" src="https://static.wixstatic.com/media/579922_1d3150dfc46844dfaf1d657e56c723d3~mv2.jpg/v1/fill/w_396,h_478,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/579922_1d3150dfc46844dfaf1d657e56c723d3~mv2.jpg" alt="image" />
+<img src="/assets/Images/guides/1d3150dfc46844dfaf1d657e56c723d3-39fd15.webp" alt="Protection contre les exploits de Windows, paramètres du programme GoaT.exe : options Code integrity guard et Control flow guard" width="527" height="634">
 
-- Excluez **1)** `gamename.exe`, **2)** le dossier du jeu, et **3)** le dossier du cache de shaders de votre antivirus
-- Excluez du Control Flow Guard : Démarrer → **Protection contre les attaques** → **Paramètres du programme** → Ajoutez **Cyberpunk2077.exe** → **Protection du flux de contrôle (CFG)** → **Remplacer** → **Désactivé**
+- Excluez de votre antivirus **1)** `Cyberpunk2077.exe` (dans `bin\x64` du dossier du jeu), **2)** le dossier du jeu, **3)** les dossiers d'installation et de téléchargements de Ghost of the Grid, et **4)** le dossier du cache de shaders
+- Excluez du Control Flow Guard : Démarrer → **Protection contre les attaques** → **Paramètres du programme** → Ajoutez **Cyberpunk2077.exe** → **Protection du flux de contrôle (CFG)** → **Remplacer** → **Désactivé**. La capture montre ces réglages pour un autre programme : utilisez `Cyberpunk2077.exe`.
 
 </div>

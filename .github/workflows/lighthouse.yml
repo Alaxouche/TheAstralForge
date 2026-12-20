@@ -11,15 +11,17 @@ jobs:
   lighthouse:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: ruby/setup-ruby@v1
+      - uses: actions/setup-node@v7
         with:
-          ruby-version: '3.3'
-          bundler-cache: true
+          node-version: "22"
+          cache: npm
 
-      - name: Build Jekyll
-        run: JEKYLL_ENV=production bundle exec jekyll build --trace
+      - run: npm ci
+
+      - name: Build site
+        run: npm run build
 
       - name: Serve site
         run: npx --yes http-server _site -p 8080 -s &
