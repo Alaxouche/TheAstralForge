@@ -9,6 +9,32 @@ nav_order: 2
 <p><span lang="en">Every version of the list since its release: what was added, removed, fixed, tweaked and updated.</span><span lang="fr">Chaque version de la liste depuis sa sortie : ce qui a été ajouté, retiré, corrigé, ajusté et mis à jour.</span></p>
 
 <details markdown="1">
+<summary>v3.2.0.0 - December 21, 2026</summary>
+  
+**Update Importance:** MEDIUM  
+**SAVE COMPATIBLE**  
+
+---
+
+### Additions:
+- Added Custom Crate Colors
+- Added Realistic Star Systems
+- Added Somnati's Logic Loader
+- Added Somnati's Planet Detail
+- Added Somnati's Planet Pallet
+
+### Updates:
+- Updated Better Deposit Colors
+- Updated Custom Panels
+- Updated Exosolar's and Babs' Beyond Base Building
+- Updated Keep Gifting
+- Updated Renewed Riddles
+- Updated Ship and Multitool Upgrade Terminals
+- Updated Small Panels
+
+</details>
+
+<details markdown="1">
 <summary>v3.1.0.0 - November 20, 2026</summary>
   
 **Update Importance:** MEDIUM  
